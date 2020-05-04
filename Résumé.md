@@ -1,4 +1,4 @@
-*A résumé is a document used and created by a person to present their background, skills, and accomplishments. A typical résumé contains a "summary" of relevant job experience and education.*
+*A résumé is a document used and created by a person to present their background, skills, and accomplishments. A typical résumé contains a "summary" of relevant job experience and education.[[1]](https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9)*
 
 Resum created in this project contains following information:
 * personal information
